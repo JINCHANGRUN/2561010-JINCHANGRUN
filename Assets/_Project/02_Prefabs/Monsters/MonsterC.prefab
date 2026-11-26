@@ -186,6 +186,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 263e1a12a634d6440824b8959cafbdd3, type: 3}
   - {fileID: 21300000, guid: 7b9fb2b0962c22547875ddc79722e808, type: 3}
   - {fileID: 21300000, guid: ef5c1b4f499146847af01b4bc5760c8c, type: 3}
+  - {fileID: 21300000, guid: 450feb4dcee3ef847848a7012148afc2, type: 3}
   hitFrames:
   - {fileID: 21300000, guid: f37717164d1186c43990a5e3700d6678, type: 3}
   deathFrames:
@@ -252,22 +253,21 @@ MonoBehaviour:
   - 0
   attack2DashFrameTimes:
   - 0
-  - 0
   hitFrameTimes: []
   deathFrameTimes: []
   attack1Sfx:
     clip: {fileID: 8300000, guid: bc5da74bcfb16544ca2f0eb87acba661, type: 3}
-    volume: 1
+    volume: 0.655
     pitchVariance: 0.05
   attack2Sfx:
     clip: {fileID: 8300000, guid: dfc8ac7346fd01549ae338b1d0ee082d, type: 3}
-    volume: 1
+    volume: 0.677
     pitchVariance: 0.05
   hitSfx:
     clip: {fileID: 8300000, guid: 61e37d32b9097114e9d5f6743f937bad, type: 3}
-    volume: 1
+    volume: 0.623
     pitchVariance: 0.05
   deathSfx:
     clip: {fileID: 8300000, guid: 0eba511020b5d1f468d6085b6e39c9ee, type: 3}
-    volume: 1
+    volume: 0.671
     pitchVariance: 0.05
