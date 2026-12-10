@@ -359,8 +359,6 @@ MonoBehaviour:
   - {fileID: 21300000, guid: d9a4d6627d6546db8bcb10042947b898, type: 3}
   - {fileID: 21300000, guid: 0b6943bab8aa49e182b60920b4b77ea7, type: 3}
   - {fileID: 21300000, guid: 337bb5ec456142bd8d1089a9441237f0, type: 3}
-  - {fileID: 21300000, guid: b3b0c15ffe264b61a13c7f8b3fcd7e91, type: 3}
-  - {fileID: 21300000, guid: 3aa8e4df282459b40ac43537fe3e9d72, type: 3}
   attack2Frames:
   - {fileID: 21300000, guid: 56e0ca3da8f044d18d4d1e87ee3ff388, type: 3}
   - {fileID: 21300000, guid: d4b5b1be4b2f4945bed29169a1da97ce, type: 3}
@@ -380,7 +378,6 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 5d9336ffda5e43c68c6f866d4f6bee0c, type: 3}
   hitFrames:
   - {fileID: 21300000, guid: 8b675f076ab9e1446925d48fe3c7f467, type: 3}
-  - {fileID: 21300000, guid: 019310e61a4b4fc498a517e2997f9ed7, type: 3}
   deathFrames:
   - {fileID: 21300000, guid: 53512576c609c6c44b228067db1d37ae, type: 3}
   - {fileID: 21300000, guid: 4171b6ea9cb5b7b44abb9a172329f487, type: 3}
@@ -417,7 +414,7 @@ MonoBehaviour:
   attack2EffectStartFrame: 12
   attack2EffectOffset: {x: -3.62, y: -4.84, z: 0}
   attack2EffectScale: {x: 2, y: 2, z: 1}
-  attack2DamageFrame: 9
+  attack2DamageFrame: 12
   attack1Sfx:
     clip: {fileID: 8300000, guid: 50419ca7116ccb94a9ba71f41db6fca0, type: 3}
     volume: 0.315
